@@ -1,5 +1,3 @@
-# The SoundBounds Resource Pack Format
-
 SoundBounds uses an unconventional resource pack format. Here is an example of the required file structure:
 ```
 .
