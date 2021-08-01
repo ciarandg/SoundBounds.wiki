@@ -30,4 +30,6 @@ SoundBounds uses an unconventional resource pack format. Here is an example of t
 ├── pack.mcmeta
 └── pack.png
 ```
-As you can see, SoundBounds uses Minecraft's `pack.mcmeta` and `pack.png` files, as well as some of its standard directory structure, but uses an `sb.json` file instead of `sounds.json` and keeps all ogg files under a single `music` directory in `assets/soundbounds`. Although the `.ogg` files in this example have a consistent naming scheme, there is no such requirement; all audio filenames will be specified inside your `sb.json` file. Note that SoundBounds requires all audio assets to be `.ogg` files. I use FFmpeg for all my transcoding needs, but there are lots of alternatives out there.
+As you can see, SoundBounds uses Minecraft's `pack.mcmeta` and `pack.png` files, as well as some of its standard directory structure, but uses an `sb.json` file instead of `sounds.json` and keeps all ogg files under a single `music` directory in `assets/soundbounds`. Although the `.ogg` files in this example have a consistent naming scheme, there is no such requirement; all audio filenames will be specified inside your `sb.json` file.
+
+Note that SoundBounds requires all audio assets to be `.ogg` files. I use FFmpeg for all my transcoding needs, but there are lots of alternatives out there. Additionally, keep in mind that your metadata and audio files **must** be stored under `assets/soundbounds`. You can't switch the `soundbounds` directory out for some other name.
